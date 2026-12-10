@@ -3,7 +3,7 @@
  "package": "ovstorage",
  "version": "1.0.0",
  "title": "مكتبة ovstorage للغة APL",
- "description": "مكتبة ovstorage للغة APL. كلمات عربية للغة APL تلف حزمة ovstorage.",
+ "description": "روابط تخزين سريعة بأسماء عربية: المدخلات غير المتزامنة والأخطاء.",
  "entry": "ovstorage_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
